@@ -41,7 +41,10 @@
 
 ### Salvando expectativa de desempenho
 
-[https://github.com/brenofelixsousa/gamification-workbench/commit/4309799fd9335a6ac64bd36b157b0e4d23709e12](https://github.com/brenofelixsousa/gamification-workbench/commit/4309799fd9335a6ac64bd36b157b0e4d23709e12)
+* [https://github.com/brenofelixsousa/gamification-workbench/commit/4309799fd9335a6ac64bd36b157b0e4d23709e12](https://github.com/brenofelixsousa/gamification-workbench/commit/4309799fd9335a6ac64bd36b157b0e4d23709e12)
 
+### Resultado
+
+![https://i.ibb.co/6rz4rMv/Screen-Shot-2021-08-12-at-1-34-50-AM.png](https://i.ibb.co/6rz4rMv/Screen-Shot-2021-08-12-at-1-34-50-AM.png)
 
 
